@@ -1,0 +1,245 @@
+.publish-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+}
+
+.publish-modal-card {
+  background: white;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+}
+
+.publish-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid #DADDE1;
+  flex-shrink: 0;
+}
+
+.publish-modal-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1C1E21;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.publish-modal-title-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: #E7F3E8;
+  border-radius: 50%;
+  color: #31A24C;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.publish-modal-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #65676B;
+  font-size: 20px;
+  line-height: 1;
+  border-radius: 4px;
+  transition: background 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.publish-modal-close:hover {
+  background: #F0F2F5;
+  color: #1C1E21;
+}
+
+.publish-modal-body {
+  padding: 20px 24px;
+  flex: 1;
+}
+
+.publish-summary-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.publish-summary-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #F0F2F5;
+  font-size: 13px;
+}
+
+.publish-summary-row:last-child {
+  border-bottom: none;
+}
+
+.publish-summary-label {
+  font-weight: 600;
+  color: #65676B;
+  min-width: 100px;
+  flex-shrink: 0;
+}
+
+.publish-summary-value {
+  color: #1C1E21;
+  word-break: break-all;
+}
+
+.publish-summary-value--mono {
+  font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  font-size: 12px;
+  color: #0866FF;
+}
+
+.publish-summary-divider {
+  border: none;
+  border-top: 1px solid #DADDE1;
+  margin: 12px 0;
+}
+
+.publish-enhancements-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.publish-enhancements-label {
+  font-weight: 600;
+  color: #65676B;
+  min-width: 100px;
+  flex-shrink: 0;
+}
+
+.publish-enhancements-value {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #1C1E21;
+}
+
+.publish-enhancements-warning-icon {
+  color: #F5A623;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.publish-enhancements-off {
+  color: #65676B;
+  font-style: italic;
+}
+
+.publish-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 16px 24px;
+  border-top: 1px solid #DADDE1;
+  flex-shrink: 0;
+}
+
+.publish-btn-cancel {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #65676B;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: color 0.15s, background 0.15s;
+  margin-right: auto;
+}
+
+.publish-btn-cancel:hover {
+  background: #F0F2F5;
+  color: #1C1E21;
+}
+
+.publish-btn-draft {
+  background: white;
+  border: 1px solid #DADDE1;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1C1E21;
+  padding: 8px 16px;
+  transition: background 0.15s;
+}
+
+.publish-btn-draft:hover:not(:disabled) {
+  background: #F0F2F5;
+}
+
+.publish-btn-draft:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.publish-btn-publish {
+  background: #0866FF;
+  border: 1px solid #0866FF;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  padding: 8px 18px;
+  transition: background 0.15s, border-color 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.publish-btn-publish:hover:not(:disabled) {
+  background: #0757D1;
+  border-color: #0757D1;
+}
+
+.publish-btn-publish:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.publish-btn-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: publish-spin 0.6s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes publish-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

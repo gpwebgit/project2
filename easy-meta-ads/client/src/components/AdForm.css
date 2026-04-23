@@ -1,0 +1,156 @@
+.ad-form {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.format-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.format-tab {
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #DADDE1;
+  background: white;
+  font-size: 14px;
+  font-weight: 500;
+  color: #65676B;
+  transition: all 0.15s;
+}
+
+.format-tab.active {
+  background: #0866FF;
+  border-color: #0866FF;
+  color: white;
+}
+
+.format-tab:hover:not(.active) {
+  background: #F0F2F5;
+}
+
+.ad-form-section {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.section-header {
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1C1E21;
+  margin: 0 0 4px;
+}
+
+.section-desc {
+  font-size: 13px;
+  color: #65676B;
+  margin: 0 0 16px;
+}
+
+.section-body {
+  /* placeholder slots rendered as empty divs have no visual output */
+}
+
+.form-footer {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  border-top: 1px solid #DADDE1;
+  padding: 16px 24px;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin: 0 -24px -24px;
+  border-radius: 0 0 8px 8px;
+}
+
+.form-footer-left {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: 1px solid transparent;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-outline {
+  background: white;
+  border-color: #DADDE1;
+  color: #1C1E21;
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: #F0F2F5;
+}
+
+.btn-primary {
+  background: #0866FF;
+  border-color: #0866FF;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #0757D1;
+  border-color: #0757D1;
+}
+
+.ad-name-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.ad-name-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1C1E21;
+}
+
+.ad-name-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #DADDE1;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #1C1E21;
+  background: white;
+  transition: border-color 0.15s;
+  box-sizing: border-box;
+}
+
+.ad-name-input:focus {
+  outline: none;
+  border-color: #0866FF;
+  box-shadow: 0 0 0 3px rgba(8, 102, 255, 0.15);
+}
+
+.ad-name-input.error {
+  border-color: #FA3E3E;
+}
+
+.field-error {
+  font-size: 12px;
+  color: #FA3E3E;
+  margin: 0;
+}

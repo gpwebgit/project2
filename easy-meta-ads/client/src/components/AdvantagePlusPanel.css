@@ -1,0 +1,192 @@
+/* ─── Advantage+ Panel Container ─────────────────────────────────────────── */
+.app-advantage-panel {
+  border: 1px solid #dddfe2;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* ─── Header ──────────────────────────────────────────────────────────────── */
+.app-advantage-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 16px;
+  background: #f0f2f5;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  gap: 8px;
+  transition: background 0.15s;
+}
+
+.app-advantage-header:hover {
+  background: #e4e6ea;
+}
+
+.app-advantage-header-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1c1e21;
+  line-height: 1.3;
+}
+
+/* ─── Chevron ─────────────────────────────────────────────────────────────── */
+.app-advantage-chevron {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.app-advantage-chevron.expanded {
+  transform: rotate(180deg);
+}
+
+/* ─── Body ────────────────────────────────────────────────────────────────── */
+.app-advantage-body {
+  padding: 0 0 4px 0;
+  border-top: 1px solid #dddfe2;
+}
+
+/* ─── Warning Banner ──────────────────────────────────────────────────────── */
+.app-advantage-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 12px 16px;
+  padding: 10px 12px;
+  background: #fff8ec;
+  border: 1px solid #f5a623;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #6d4c00;
+  line-height: 1.45;
+}
+
+.app-advantage-warning-icon {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ─── Section Header ──────────────────────────────────────────────────────── */
+.app-toggle-section-header {
+  padding: 14px 16px 6px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #65676b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ─── Toggle Row ──────────────────────────────────────────────────────────── */
+.app-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 16px;
+  transition: background 0.1s;
+}
+
+.app-toggle-row:hover {
+  background: #f7f8fa;
+}
+
+.app-toggle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.app-toggle-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1c1e21;
+  line-height: 1.3;
+}
+
+.app-toggle-desc {
+  font-size: 12px;
+  color: #65676b;
+  line-height: 1.4;
+}
+
+/* ─── Toggle Switch ───────────────────────────────────────────────────────── */
+.app-toggle-switch {
+  width: 44px;
+  height: 24px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+  flex-shrink: 0;
+  padding: 0;
+  outline: none;
+}
+
+.app-toggle-switch:focus-visible {
+  box-shadow: 0 0 0 3px rgba(8, 102, 255, 0.35);
+}
+
+.app-toggle-switch.off {
+  background: #bec3c9;
+}
+
+.app-toggle-switch.on {
+  background: #0866ff;
+}
+
+.app-toggle-switch::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  top: 2px;
+  transition: left 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.app-toggle-switch.off::after {
+  left: 2px;
+}
+
+.app-toggle-switch.on::after {
+  left: 22px;
+}
+
+/* ─── Footer / Reset ──────────────────────────────────────────────────────── */
+.app-advantage-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 8px 16px 12px 16px;
+  border-top: 1px solid #f0f2f5;
+  margin-top: 4px;
+}
+
+.app-advantage-reset {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #0866ff;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s, text-decoration 0.15s;
+  line-height: 1;
+}
+
+.app-advantage-reset:hover {
+  color: #0550c8;
+  text-decoration: underline;
+}
+
+.app-advantage-reset:focus-visible {
+  outline: 2px solid rgba(8, 102, 255, 0.4);
+  outline-offset: 2px;
+  border-radius: 2px;
+}

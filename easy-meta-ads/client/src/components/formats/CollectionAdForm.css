@@ -1,0 +1,77 @@
+.collection-section-label {
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #65676B;
+  margin-bottom: 16px;
+}
+
+.collection-section-divider {
+  border: none;
+  border-top: 1px solid #DADDE1;
+  margin: 24px 0;
+}
+
+/* Product images 2x2 grid */
+.collection-product-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.collection-product-slot {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.collection-product-slot-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #65676B;
+}
+
+.collection-product-note {
+  font-size: 12px;
+  color: #65676B;
+  margin-top: 4px;
+  margin-bottom: 0;
+  font-style: italic;
+}
+
+.collection-field-group {
+  margin-bottom: 16px;
+}
+
+.collection-field-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1C1E21;
+  margin-bottom: 6px;
+}
+
+.collection-field-input {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #DADDE1;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #1C1E21;
+  background: white;
+  box-sizing: border-box;
+}
+
+.collection-field-input:focus {
+  outline: none;
+  border-color: #0866FF;
+  box-shadow: 0 0 0 2px rgba(8, 102, 255, 0.12);
+}
+
+.collection-field-hint {
+  font-size: 12px;
+  color: #65676B;
+  margin-top: 4px;
+}

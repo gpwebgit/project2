@@ -1,0 +1,112 @@
+.carousel-card {
+  border: 1px solid #DADDE1;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: #FAFAFA;
+}
+
+.carousel-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.carousel-card-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #1C1E21;
+}
+
+.btn-remove-card {
+  background: none;
+  border: none;
+  color: #65676B;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+}
+
+.btn-remove-card:hover:not(:disabled) {
+  color: #F02849;
+}
+
+.btn-remove-card:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.btn-add-card {
+  width: 100%;
+  padding: 10px;
+  border: 1px dashed #DADDE1;
+  border-radius: 6px;
+  background: white;
+  color: #0866FF;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-add-card:hover {
+  background: #F0F6FF;
+}
+
+.carousel-section-divider {
+  border: none;
+  border-top: 1px solid #DADDE1;
+  margin: 24px 0;
+}
+
+.carousel-section-label {
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #65676B;
+  margin-bottom: 16px;
+}
+
+.carousel-card-field {
+  margin-bottom: 12px;
+}
+
+.carousel-card-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1C1E21;
+  margin-bottom: 4px;
+}
+
+.carousel-card-field input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #DADDE1;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #1C1E21;
+  background: white;
+  box-sizing: border-box;
+}
+
+.carousel-card-field input:focus {
+  outline: none;
+  border-color: #0866FF;
+  box-shadow: 0 0 0 2px rgba(8, 102, 255, 0.12);
+}
+
+.carousel-url-note {
+  font-size: 12px;
+  color: #65676B;
+  margin-top: -8px;
+  margin-bottom: 16px;
+  font-style: italic;
+}
+
+.carousel-cards-count {
+  font-size: 12px;
+  color: #65676B;
+  margin-bottom: 8px;
+}

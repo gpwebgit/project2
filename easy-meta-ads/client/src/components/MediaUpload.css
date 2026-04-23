@@ -1,0 +1,156 @@
+.upload-zone {
+  border: 2px dashed #DADDE1;
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+  background: #FAFAFA;
+}
+
+.upload-zone:hover,
+.upload-zone.dragging {
+  border-color: #0866FF;
+  background: #F0F6FF;
+}
+
+.upload-zone.dragging {
+  border-style: solid;
+}
+
+.upload-zone.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.upload-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: #65676B;
+}
+
+.upload-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1C1E21;
+  margin-bottom: 4px;
+}
+
+.upload-subtext {
+  font-size: 12px;
+  color: #65676B;
+}
+
+/* Uploading state */
+.upload-progress-wrap {
+  padding: 16px 0;
+}
+
+.upload-filename {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1C1E21;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.upload-status-text {
+  font-size: 12px;
+  color: #65676B;
+  margin-bottom: 8px;
+}
+
+.progress-bar-wrap {
+  background: #E9EBF0;
+  border-radius: 4px;
+  height: 6px;
+  margin: 12px 0;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 4px;
+  background: #0866FF;
+  transition: width 0.2s ease;
+}
+
+.upload-percent {
+  font-size: 12px;
+  color: #0866FF;
+  font-weight: 600;
+}
+
+/* Preview state */
+.preview-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.preview-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.preview-img,
+.preview-video {
+  max-height: 200px;
+  border-radius: 8px;
+  display: block;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.preview-remove {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: white;
+  border: 1px solid #DADDE1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #65676B;
+  line-height: 1;
+  padding: 0;
+  transition: background 0.1s, color 0.1s;
+}
+
+.preview-remove:hover {
+  background: #F02849;
+  color: white;
+  border-color: #F02849;
+}
+
+.preview-replace {
+  font-size: 13px;
+  color: #0866FF;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.preview-replace:hover {
+  color: #0550C4;
+}
+
+/* Error */
+.upload-error {
+  font-size: 13px;
+  color: #F02849;
+  margin-top: 8px;
+}
